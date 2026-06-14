@@ -1,7 +1,7 @@
 """Central configuration for Jempol Turbo."""
 
-import os
 from __future__ import annotations
+import os
 
 APP_NAME = "Jempol Turbo"
 APP_DESCRIPTION = "Real-Time Typing Battle berbasis WebSocket + Raw TCP Python."
